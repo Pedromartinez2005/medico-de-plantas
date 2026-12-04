@@ -1,0 +1,17 @@
+# Médico de plantas · librerías para ejecutar medico_de_plantas.ipynb en local
+# Instalar con:  pip install -r requirements.txt
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.9
+scipy>=1.13
+scikit-learn>=1.6      # probado con 1.6.1
+scikit-image>=0.25     # probado con 0.25.0
+pillow>=10.0
+jinja2>=3.1            # tablas con formato en pandas
+faiss-cpu>=1.9         # índice y búsqueda de vecinos (probado con 1.15.1)
+jupyter
+
+# Solo hacen falta con RECALCULAR = True (ResNet50 y CLIP como extractores):
+torch>=2.5             # probado con 2.14.1 (CPU)
+torchvision>=0.20      # probado con 0.29.1
+transformers>=4.45     # probado con 5.21.0
