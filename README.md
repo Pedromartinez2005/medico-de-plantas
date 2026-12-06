@@ -1,7 +1,7 @@
 # Médico de plantas
 
 **Proyecto 11 · Algoritmos y Arquitecturas para Procesado de Imágenes (UPM, curso 2026–2027)**
-Pedro Martínez Gutiérrez (trabajo individual)
+Pedro Martínez Gutiérrez
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pedromartinez2005/medico-de-plantas/blob/main/medico_de_plantas.ipynb)
 
